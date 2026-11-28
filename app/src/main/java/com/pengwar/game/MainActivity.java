@@ -23,7 +23,8 @@ public class MainActivity extends Activity {
         web.setBackgroundColor(Color.parseColor("#16324f"));
         WebSettings ws = web.getSettings();
         ws.setJavaScriptEnabled(true);
-        ws.setDomStorageEnabled(true); // 스테이지 진행 저장(localStorage)
+        ws.setDomStorageEnabled(true);
+        ws.setAllowFileAccess(true); // 스테이지 진행 저장(localStorage)
         ws.setMediaPlaybackRequiresUserGesture(false);
         web.setWebViewClient(new WebViewClient());
         setContentView(web);
